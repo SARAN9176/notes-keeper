@@ -512,9 +512,9 @@
   font-size: 13px;
   line-height: 1.65;
   display: -webkit-box;
+  -webkit-box-orient: vertical;
   -webkit-line-clamp: 4;
   line-clamp: 4;
-  -webkit-box-orient: vertical;
   overflow: hidden;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
